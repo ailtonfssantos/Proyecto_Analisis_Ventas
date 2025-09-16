@@ -1,0 +1,201 @@
+fecha,producto,categoria,region,cantidad,precio_unitario,cliente,ingresos_totales
+2025-08-31,Teclado,Electrónica,Sevilla,8,463.82,Berta Mesa Galiano,3710.56
+2025-05-03,Mouse,Electrónica,Barcelona,3,1491.22,Severino Roselló,4473.66
+2025-05-03,Smartphone,Electrónica,Sevilla,7,959.25,Elvira Morell Serrano,6714.75
+2025-01-11,Tablet,Electrónica,Barcelona,9,281.33,Martín Matas Huerta,2531.97
+2025-08-24,Tablet,Electrónica,Madrid,3,818.57,Teodoro Gonzalo Rivas Mayol,2455.71
+2024-12-04,Laptop,Electrónica,Valencia,9,700.08,Luz Martín-Acosta,6300.72
+2025-01-02,Laptop,Electrónica,Madrid,4,1180.48,Fortunato Gracia Arribas,4721.92
+2025-09-05,Smartphone,Electrónica,Barcelona,8,1259.63,Joaquina Almudena Suárez Lara,10077.04
+2025-01-24,Tablet,Electrónica,Madrid,8,511.9,Jaime Ripoll Bravo,4095.2
+2024-11-05,Laptop,Electrónica,Sevilla,8,1099.22,Agustín Sanmartín Galindo,8793.76
+2025-01-25,Tablet,Electrónica,Madrid,2,240.07,Mamen Rocamora Alcalde,480.14
+2024-11-07,Monitor,Electrónica,Sevilla,7,1190.53,Zoraida Martin Infante,8333.71
+2025-01-18,Tablet,Electrónica,Barcelona,8,1406.19,Charo Giménez-Cobos,11249.52
+2025-02-24,Teclado,Electrónica,Madrid,9,999.09,Sebastián del Cornejo,8991.81
+2025-07-02,Monitor,Electrónica,Madrid,1,790.71,Pancho Cózar,790.71
+2025-01-28,Smartphone,Electrónica,Bilbao,9,1426.34,Godofredo Sedano Ruiz,12837.06
+2024-11-15,Auriculares,Electrónica,Barcelona,8,805.87,Heliodoro Gregorio Salom Cañizares,6446.96
+2025-07-25,Smartwatch,Electrónica,Barcelona,3,1450.5,Carlota Badía,4351.5
+2025-07-25,Smartwatch,Electrónica,Bilbao,1,296.48,Begoña Olmedo Saura,296.48
+2024-12-23,Smartwatch,Electrónica,Málaga,10,455.69,Fátima Pedrosa Pinilla,4556.9
+2025-08-31,Tablet,Electrónica,Barcelona,2,555.07,Ramón Roura Sevillano,1110.14
+2025-04-06,Smartwatch,Electrónica,Barcelona,2,974.88,Bartolomé Carnero-Girona,1949.76
+2025-05-20,Auriculares,Electrónica,Málaga,2,253.09,Sabina Boix Villa,506.18
+2025-02-27,Mouse,Electrónica,Madrid,6,1022.88,Juan Luis Cobos Vilar,6137.28
+2025-04-16,Tablet,Electrónica,Madrid,7,1468.68,Íngrid Ródenas Lozano,10280.76
+2025-06-06,Auriculares,Electrónica,Valencia,5,1043.59,Juanita Revilla Madrid,5217.95
+2025-08-11,Teclado,Electrónica,Sevilla,8,1172.14,Eufemia Garmendia,9377.12
+2024-12-28,Laptop,Electrónica,Málaga,4,225.1,Nuria González-Cerezo,900.4
+2025-02-10,Smartphone,Electrónica,Málaga,9,791.5,Tatiana del Sebastián,7123.5
+2024-10-13,Smartphone,Electrónica,Bilbao,5,966.77,Vasco de Vizcaíno,4833.85
+2025-01-17,Tablet,Electrónica,Bilbao,6,1371.91,Aroa Cabrera Lastra,8231.460000000001
+2025-04-12,Laptop,Electrónica,Sevilla,7,355.14,Rosa María Jove Alfonso,2485.98
+2024-10-05,Monitor,Electrónica,Málaga,3,761.99,Cornelio Canales-Villena,2285.9700000000003
+2024-10-19,Smartphone,Electrónica,Barcelona,7,736.2,Miriam Javiera Nevado Calzada,5153.400000000001
+2024-09-30,Smartwatch,Electrónica,Madrid,9,1165.04,Jose Nuñez-Estrada,10485.36
+2024-11-18,Monitor,Electrónica,Málaga,5,706.77,Plinio Macías Jódar,3533.85
+2024-11-09,Mouse,Electrónica,Málaga,8,1324.45,Edmundo Adolfo Morcillo Paz,10595.6
+2025-07-22,Smartwatch,Electrónica,Sevilla,3,1151.52,Salomé Palmer Arana,3454.56
+2024-12-06,Laptop,Electrónica,Madrid,2,52.03,Gregorio Vega Lara,104.06
+2025-07-08,Monitor,Electrónica,Madrid,2,385.21,Mireia Robles Novoa,770.42
+2025-04-04,Laptop,Electrónica,Málaga,8,189.21,Maura María Ángeles Iñiguez Rosell,1513.68
+2024-10-28,Smartphone,Electrónica,Valencia,7,1215.85,Angelino Diego-Elorza,8510.949999999999
+2025-02-22,Teclado,Electrónica,Málaga,2,831.09,Nerea Mata,1662.18
+2025-02-08,Mouse,Electrónica,Madrid,10,810.4,Nico Fortuny Jimenez,8104.0
+2025-09-06,Laptop,Electrónica,Barcelona,2,1130.53,Josefina Javiera Garay Asenjo,2261.06
+2024-11-14,Smartphone,Electrónica,Valencia,7,790.67,Emigdio Posada Franch,5534.69
+2024-10-28,Monitor,Electrónica,Barcelona,5,64.63,Blas Duque Mínguez,323.15
+2024-09-25,Mouse,Electrónica,Madrid,6,842.2,Severino Blanco Lobo,5053.200000000001
+2025-05-27,Auriculares,Electrónica,Bilbao,6,995.77,Chita Martinez Marín,5974.62
+2025-02-26,Auriculares,Electrónica,Barcelona,9,1309.61,Teófilo Aristides Martinez Garcés,11786.49
+2025-03-09,Auriculares,Electrónica,Sevilla,8,945.77,Cipriano Conesa Andrade,7566.16
+2024-12-10,Tablet,Electrónica,Barcelona,5,1050.7,Cirino Martin Alberola,5253.5
+2024-12-26,Mouse,Electrónica,Málaga,1,1432.99,Josué Alcántara Llopis,1432.99
+2025-03-22,Monitor,Electrónica,Sevilla,3,316.97,Angélica del Checa,950.9100000000001
+2024-10-28,Monitor,Electrónica,Málaga,9,1074.85,Ainoa Toledo Milla,9673.65
+2025-08-24,Laptop,Electrónica,Sevilla,3,337.71,Abel Sevillano,1013.1299999999999
+2024-11-17,Mouse,Electrónica,Madrid,4,1421.35,Dominga Lobato Mata,5685.4
+2024-09-24,Smartwatch,Electrónica,Barcelona,9,205.02,Rolando Jaume Sanmiguel,1845.18
+2024-12-15,Mouse,Electrónica,Sevilla,6,1469.77,María Teresa Paz Mata Valera,8818.619999999999
+2025-04-22,Mouse,Electrónica,Málaga,4,131.59,Leire Bello-Villanueva,526.36
+2024-10-08,Laptop,Electrónica,Barcelona,9,805.96,Guadalupe Mendizábal Garcia,7253.64
+2025-01-10,Smartwatch,Electrónica,Málaga,10,1068.05,Nicolasa Mayoral Alberola,10680.5
+2025-01-28,Mouse,Electrónica,Bilbao,8,1221.31,Sara Calzada,9770.48
+2025-04-18,Monitor,Electrónica,Sevilla,2,1356.83,Pastor Agudo Gabaldón,2713.66
+2025-01-15,Auriculares,Electrónica,Málaga,9,1299.27,Lupita Emiliana Saavedra Ramírez,11693.43
+2024-10-01,Monitor,Electrónica,Madrid,8,1248.33,Elodia Cano Estevez,9986.64
+2025-04-09,Mouse,Electrónica,Barcelona,2,154.51,Matías Tomás-Rius,309.02
+2025-01-25,Auriculares,Electrónica,Bilbao,1,1376.14,Primitivo Cañizares Tormo,1376.14
+2025-03-09,Smartphone,Electrónica,Bilbao,10,927.69,Nayara Guitart Ferrer,9276.900000000001
+2025-02-13,Tablet,Electrónica,Bilbao,1,402.3,Encarnacion Flor Bosch,402.3
+2024-11-12,Laptop,Electrónica,Valencia,2,226.63,Jose Gelabert Pozuelo,453.26
+2025-01-29,Tablet,Electrónica,Sevilla,10,630.5,Renato Blanch Baena,6305.0
+2025-04-12,Monitor,Electrónica,Sevilla,4,1157.28,Florencio Óscar Cuéllar Lopez,4629.12
+2025-02-03,Auriculares,Electrónica,Valencia,8,679.91,Toribio Jafet Castillo Anguita,5439.28
+2025-05-06,Tablet,Electrónica,Bilbao,5,169.98,Fabio Tejera Cuenca,849.9
+2024-12-07,Tablet,Electrónica,Málaga,8,391.88,Raúl Carlos Mancebo Gutiérrez,3135.04
+2024-10-26,Auriculares,Electrónica,Madrid,6,850.6,Florentina Gárate Almeida,5103.6
+2024-12-02,Smartwatch,Electrónica,Barcelona,7,523.41,Rosalinda del Cañizares,3663.87
+2025-05-29,Monitor,Electrónica,Barcelona,3,64.53,Luna Susana Rocamora Suarez,193.59
+2024-09-26,Monitor,Electrónica,Barcelona,2,1035.08,Noemí Dalmau-Juliá,2070.16
+2025-02-16,Tablet,Electrónica,Málaga,9,1319.04,Armida Bermudez,11871.36
+2025-05-21,Monitor,Electrónica,Valencia,9,820.18,Pepe Canet Cáceres,7381.62
+2025-05-14,Laptop,Electrónica,Málaga,9,214.38,Valerio Aguilar Casal,1929.42
+2025-06-26,Tablet,Electrónica,Bilbao,5,547.93,Hilda Chamorro-Verdugo,2739.6499999999996
+2024-09-22,Teclado,Electrónica,Sevilla,6,1256.2,Hernán Montaña Alfonso,7537.200000000001
+2025-05-10,Auriculares,Electrónica,Bilbao,2,1370.02,Florencio Manrique-Zorrilla,2740.04
+2025-09-06,Smartphone,Electrónica,Bilbao,2,618.72,Cándido Avilés-Martin,1237.44
+2024-10-04,Monitor,Electrónica,Valencia,9,988.76,Amaya Colom Alcalde,8898.84
+2025-08-24,Smartphone,Electrónica,Bilbao,9,714.87,Che Landa,6433.83
+2025-01-03,Teclado,Electrónica,Sevilla,9,1177.32,Jose Francisco Pascual Amo Cáceres,10595.88
+2025-08-23,Mouse,Electrónica,Málaga,3,441.18,José del Recio,1323.54
+2024-12-11,Monitor,Electrónica,Madrid,1,1289.43,Telmo Pera,1289.43
+2024-11-20,Tablet,Electrónica,Madrid,10,1194.04,Mónica Llanos-Soriano,11940.4
+2025-03-23,Smartphone,Electrónica,Barcelona,6,839.93,Sofía Murillo,5039.58
+2025-03-10,Monitor,Electrónica,Bilbao,8,306.28,Venceslás Vilanova Colom,2450.24
+2025-01-06,Tablet,Electrónica,Bilbao,2,644.99,Silvestre Vilanova,1289.98
+2024-11-08,Auriculares,Electrónica,Barcelona,9,1069.84,Edgardo Aranda Seco,9628.56
+2025-01-30,Tablet,Electrónica,Barcelona,1,142.34,Cornelio Egea Ferrándiz,142.34
+2025-09-04,Smartphone,Electrónica,Valencia,7,1275.85,Isabel Mariño,8930.949999999999
+2024-10-12,Tablet,Electrónica,Madrid,3,1280.99,Jose Antonio Hernandez,3842.9700000000003
+2024-12-09,Smartphone,Electrónica,Bilbao,8,1096.79,Josué Melero Cantero,8774.32
+2024-09-26,Smartphone,Electrónica,Málaga,8,1252.27,Vilma Aguado López,10018.16
+2025-07-21,Tablet,Electrónica,Sevilla,1,920.72,Silvia Cándida Costa Palma,920.72
+2025-01-28,Smartphone,Electrónica,Barcelona,6,902.12,Fernanda Valcárcel Fortuny,5412.72
+2025-08-14,Smartwatch,Electrónica,Bilbao,9,756.81,Leandro Taboada Peiró,6811.289999999999
+2025-06-30,Tablet,Electrónica,Málaga,2,745.37,Cristian Serra Uriarte,1490.74
+2024-09-11,Mouse,Electrónica,Barcelona,10,1433.96,Pepita Garrido Anguita,14339.6
+2025-01-01,Mouse,Electrónica,Barcelona,3,1181.71,Juan Pablo Llorente-Serrano,3545.13
+2025-05-05,Monitor,Electrónica,Madrid,8,1147.45,Javi Llorens,9179.6
+2025-05-12,Smartphone,Electrónica,Barcelona,4,180.54,Abel Fajardo,722.16
+2025-03-08,Teclado,Electrónica,Sevilla,3,872.02,Aroa Padilla Boada,2616.06
+2024-09-26,Monitor,Electrónica,Madrid,7,1257.02,Wilfredo Salmerón Gomila,8799.14
+2025-06-19,Laptop,Electrónica,Valencia,7,697.18,Ámbar Cal Abascal,4880.259999999999
+2024-12-28,Tablet,Electrónica,Barcelona,6,991.84,Anna Villa Valero,5951.04
+2025-02-10,Mouse,Electrónica,Sevilla,10,891.47,Ruperta Almagro Cepeda,8914.7
+2025-01-03,Monitor,Electrónica,Valencia,2,100.17,Dominga Espejo Iborra,200.34
+2025-03-06,Teclado,Electrónica,Málaga,10,384.81,Eva Carballo-Figuerola,3848.1
+2024-10-29,Mouse,Electrónica,Valencia,1,401.42,Mónica Carnero Mas,401.42
+2024-10-07,Smartphone,Electrónica,Barcelona,7,585.63,Javi Portillo-Redondo,4099.41
+2024-10-29,Monitor,Electrónica,Sevilla,4,505.61,José Ángel Garcia,2022.44
+2025-03-21,Laptop,Electrónica,Bilbao,9,1276.12,Aitor Gutiérrez Salgado,11485.079999999998
+2025-06-11,Auriculares,Electrónica,Madrid,9,656.34,Jerónimo Montaña Ruiz,5907.06
+2025-07-23,Tablet,Electrónica,Málaga,2,143.4,Herminia Aguilar Coello,286.8
+2024-12-24,Monitor,Electrónica,Sevilla,7,392.67,Juan Luis Coca Guitart,2748.69
+2025-03-30,Smartphone,Electrónica,Málaga,7,265.05,Chucho Bonilla,1855.3500000000001
+2025-07-18,Auriculares,Electrónica,Málaga,2,1017.57,Anastasio del Tenorio,2035.14
+2025-06-20,Smartphone,Electrónica,Barcelona,6,1245.38,Jeremías Gutiérrez Ariño,7472.280000000001
+2025-07-25,Mouse,Electrónica,Barcelona,8,303.04,Gloria Duque Solís,2424.32
+2025-02-05,Laptop,Electrónica,Sevilla,5,552.89,Marco Cuadrado,2764.45
+2025-05-16,Auriculares,Electrónica,Bilbao,1,293.05,Nydia Moliner,293.05
+2025-08-30,Monitor,Electrónica,Barcelona,5,177.01,Bernarda Crespi Cortina,885.05
+2024-09-11,Mouse,Electrónica,Málaga,6,1433.75,Fidel Juan Macías,8602.5
+2024-12-30,Teclado,Electrónica,Barcelona,1,1235.52,Montserrat Meléndez Palacio,1235.52
+2025-01-05,Monitor,Electrónica,Barcelona,6,406.04,Timoteo Tello Coloma,2436.2400000000002
+2025-05-19,Tablet,Electrónica,Bilbao,9,487.37,Úrsula Carla Montserrat Gutiérrez,4386.33
+2024-09-15,Auriculares,Electrónica,Valencia,8,322.09,Áurea Vidal,2576.72
+2025-06-30,Teclado,Electrónica,Madrid,3,1352.4,Clemente Larrea,4057.2000000000003
+2024-09-23,Smartphone,Electrónica,Barcelona,1,242.89,Amarilis Martin Rodríguez,242.89
+2025-01-27,Mouse,Electrónica,Valencia,9,576.6,Eulalia Casanovas Vera,5189.400000000001
+2024-12-09,Laptop,Electrónica,Málaga,10,874.45,Carmina Tenorio Pol,8744.5
+2024-10-07,Mouse,Electrónica,Madrid,2,1273.37,Evangelina Goñi Gimenez,2546.74
+2024-12-06,Teclado,Electrónica,Madrid,5,261.52,Quique Duarte Manuel,1307.6
+2024-10-05,Teclado,Electrónica,Madrid,6,162.84,Cosme Quintanilla,977.04
+2025-05-11,Tablet,Electrónica,Valencia,3,1081.25,Amarilis Borrás Diéguez,3243.75
+2024-10-17,Smartphone,Electrónica,Bilbao,5,485.73,Cristian del Luís,2428.65
+2025-08-27,Tablet,Electrónica,Málaga,2,1006.19,Verónica Solana Pomares,2012.38
+2025-08-17,Laptop,Electrónica,Barcelona,2,412.1,Graciana Machado Dávila,824.2
+2024-10-16,Teclado,Electrónica,Valencia,8,255.67,Íñigo Ayllón Ropero,2045.36
+2025-05-09,Auriculares,Electrónica,Sevilla,8,1091.47,Eutimio Espejo Alegre,8731.76
+2025-07-26,Tablet,Electrónica,Madrid,8,122.69,Ema de Belmonte,981.52
+2025-05-27,Laptop,Electrónica,Barcelona,3,1310.68,Ana Rosado,3932.04
+2025-04-07,Teclado,Electrónica,Barcelona,3,442.83,Amando Roman Casanovas,1328.49
+2025-05-28,Mouse,Electrónica,Madrid,10,99.59,Miguel Arenas Acedo,995.9000000000001
+2024-10-20,Tablet,Electrónica,Madrid,1,1067.81,Alfonso Roselló-Cánovas,1067.81
+2024-10-22,Teclado,Electrónica,Barcelona,8,1461.73,Rosalina Colom Exposito,11693.84
+2025-08-27,Smartphone,Electrónica,Sevilla,7,1282.77,Emelina Alcaraz-Zamorano,8979.39
+2024-12-30,Laptop,Electrónica,Barcelona,8,603.47,Manuelita Duran Verdejo,4827.76
+2025-06-30,Laptop,Electrónica,Sevilla,9,1409.94,Buenaventura Moraleda-Crespo,12689.460000000001
+2024-12-18,Mouse,Electrónica,Sevilla,5,788.92,Andrés Marcos Morillo,3944.6
+2025-08-24,Auriculares,Electrónica,Sevilla,10,1286.93,Dionisio Juan Manuel Granados Batlle,12869.300000000001
+2024-11-11,Auriculares,Electrónica,Bilbao,9,470.17,Olimpia Artigas Palomo,4231.53
+2025-06-03,Smartphone,Electrónica,Valencia,8,643.11,Leoncio Sancho Narváez Guijarro,5144.88
+2025-03-03,Monitor,Electrónica,Málaga,10,542.05,Marcos Roig-Coca,5420.5
+2024-11-04,Smartphone,Electrónica,Málaga,7,1153.72,Jordi Blazquez Perea,8076.04
+2024-10-30,Smartphone,Electrónica,Sevilla,6,451.82,Xiomara Iñiguez Barros,2710.92
+2025-08-25,Smartwatch,Electrónica,Madrid,2,406.87,Dorotea Cañellas Rosado,813.74
+2024-11-17,Laptop,Electrónica,Sevilla,10,1113.5,Patricia Gomis-Mendoza,11135.0
+2025-01-21,Teclado,Electrónica,Sevilla,9,1128.6,Juan Pablo Beltrán Berenguer,10157.4
+2025-09-08,Smartphone,Electrónica,Málaga,3,513.51,Clara Cabello-Huertas,1540.53
+2025-06-15,Smartwatch,Electrónica,Barcelona,10,1264.81,Camila Oliveras,12648.099999999999
+2025-02-10,Smartwatch,Electrónica,Bilbao,9,393.62,Constanza Tejedor Criado,3542.58
+2025-04-07,Monitor,Electrónica,Barcelona,3,572.7,Ibán Sales Gámez,1718.1000000000001
+2025-07-17,Monitor,Electrónica,Madrid,5,1267.88,Tatiana Samper Blanes,6339.400000000001
+2024-11-03,Mouse,Electrónica,Madrid,2,681.34,Visitación Sancho,1362.68
+2025-06-02,Laptop,Electrónica,Barcelona,2,1092.16,Emiliano Viña Vizcaíno,2184.32
+2024-11-09,Tablet,Electrónica,Bilbao,1,726.95,Emelina Torrijos,726.95
+2025-02-18,Laptop,Electrónica,Valencia,5,1150.58,Elba Larrañaga Font,5752.9
+2025-06-06,Mouse,Electrónica,Málaga,10,616.92,María Gonzalez Lledó,6169.2
+2025-04-27,Teclado,Electrónica,Valencia,8,767.63,Inés Alcalde Conesa,6141.04
+2025-02-09,Smartwatch,Electrónica,Sevilla,8,933.08,Albert Manso Hernández,7464.64
+2025-09-10,Tablet,Electrónica,Madrid,6,1356.07,Dalila Coronado Quintanilla,8136.42
+2025-03-21,Tablet,Electrónica,Madrid,1,1355.0,Marcos Julián-Vicente,1355.0
+2025-08-22,Auriculares,Electrónica,Madrid,7,1342.59,Jafet Rubén Niño Dueñas,9398.13
+2025-03-19,Monitor,Electrónica,Valencia,9,931.96,Efraín Manrique Águila,8387.64
+2025-05-21,Laptop,Electrónica,Valencia,10,729.92,Juan Rogelio Carbó Piñeiro,7299.2
+2024-10-15,Monitor,Electrónica,Valencia,5,663.89,Angelita de Sierra,3319.45
+2025-04-29,Laptop,Electrónica,Bilbao,6,735.86,Lorena Fajardo Bellido,4415.16
+2025-05-07,Laptop,Electrónica,Bilbao,4,932.18,Ramiro de Garrido,3728.72
+2025-01-17,Smartwatch,Electrónica,Málaga,9,1000.7,Noelia Osorio Lloret,9006.300000000001
+2024-11-12,Smartwatch,Electrónica,Bilbao,10,1177.83,Vicente Castillo-Santamaria,11778.3
+2024-12-29,Smartphone,Electrónica,Valencia,2,1045.48,Amando de Cruz,2090.96
+2025-01-04,Smartphone,Electrónica,Sevilla,10,924.7,Violeta de Gonzalo,9247.0
+2024-12-24,Auriculares,Electrónica,Bilbao,2,248.96,Natanael del Chico,497.92
+2024-10-04,Auriculares,Electrónica,Sevilla,3,907.54,Gracia Cáceres Murcia,2722.62
+2025-01-05,Mouse,Electrónica,Bilbao,6,154.01,Eric Sancho Gutiérrez Silva,924.06
+2025-05-22,Laptop,Electrónica,Barcelona,1,920.09,Jimena Malo-Bayo,920.09
+2024-12-22,Monitor,Electrónica,Madrid,10,430.3,María de Guzmán,4303.0
+2025-07-15,Teclado,Electrónica,Bilbao,3,681.89,Verónica Lillo Jiménez,2045.67
+2025-07-24,Smartwatch,Electrónica,Sevilla,6,1011.13,Yésica Duarte Vilanova,6066.78
+2024-10-08,Auriculares,Electrónica,Madrid,2,1421.19,Benito de Madrigal,2842.38
